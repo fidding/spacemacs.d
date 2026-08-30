@@ -1,4 +1,5 @@
 
+
 # fidding emacs配置
 个人的spacemacs layer配置 , 开发堆栈(php/python+html+css+js)
 <p align="center"><img src="/images/picture.png" alt="fidding"/></p>
@@ -30,7 +31,7 @@ dotspacemacs-configuration-layer-path '("~/spacemacs.d/")
 ```
 2. 引用配置
 ```
-dotspacemacs-configuration-layers '(fidding）
+dotspacemacs-configuration-layers '(fidding)
 ```
 
 ## 都有什么
